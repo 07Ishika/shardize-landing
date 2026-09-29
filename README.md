@@ -100,6 +100,9 @@ http://localhost:5173/
 - **Shardize-Client** — the actual web app (register, login, upload, dashboard)
 - **decentralized-storage** — Django backend + IPFS + node agent
 
+- [Shardize-Client](https://github.com/07Ishika/Shardize-Client) — the actual web app (register, login, upload, dashboard)
+- [decentralized-storage](https://github.com/meetrshah2112/decentralized-storage) — Django backend + IPFS + node agent, developed by a teammate
+
 ---
 
 ## Future Work
